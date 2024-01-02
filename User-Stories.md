@@ -20,3 +20,15 @@
   * When I enter invalid data on the log-in form:
     * I would like the site to inform me of the validations I have failed, and to repopulate the form with my valid entries (except my password).
       * So I can try again without needing to refill the form where my entries were valid.
+
+## Demo User
+* As an unregistered and unauthorized user, I would like an easy to find button on both the `/signup` or `/login` pages. This button would allow me to visit the site as a guest without having to sign-up or log-in.
+  * When I'm on either the `/signup` or `/login` pages:
+    * I can click on a Demo User button that logs me in and allows me to navigate the site as any other user would.
+      * So that I can test the site's features and functionality without needing to enter credentials.
+
+## Log out
+* As a logged in user, I want to be able to easily log out through a button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to a landing/home page.
+      * So I can easily log out and keep my information secure.
