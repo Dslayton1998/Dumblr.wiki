@@ -16,6 +16,7 @@
 | id          	   | integer   	  | not null, primary key 	|
 | title       	   | string    	  | not null              	|
 | blog_name        | string       | not null                    |
+| description      | string       | not null                    |
 | owner_id   	   | integer   	  | not null, foreign key       |
 | profile_image    | string    	  | optional              	|
 | background_image | string    	  | optional              	|
@@ -62,4 +63,4 @@
 * `user_id` references `Users` table
 
 # Visual:
-![Screenshot (12)](https://github.com/Dslayton1998/Dumblr/assets/132595544/bc01762a-223a-41a3-94b6-c49bb520f9a1)
+![Screenshot (14)](https://github.com/Dslayton1998/Dumblr/assets/132595544/9cdaf140-999a-4c44-a77a-cda3e36ce611)
