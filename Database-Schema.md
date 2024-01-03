@@ -18,7 +18,7 @@
 | blog_name        | string       | not null                    |
 | description      | string       | not null                    |
 | owner_id   	   | integer   	  | not null, foreign key       |
-| profile_image    | string    	  | optional              	|
+| profile_image    | string    	  | not null              	|
 | background_image | string    	  | optional              	|
 | primary_blog     | boolean      | not null              	|
 | public           | boolean      | not null              	|
