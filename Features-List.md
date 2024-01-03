@@ -18,4 +18,22 @@
 * Logged in users can update the content of any of their comments.
 * Logged in users can delete any comment they created.
 
-# 4. YTBD...
+# 4. Likes
+* Unregistered/unauthorized or logged in users can view how may likes a post has.
+* Logged in users can create/add a like on any post.
+* Logged in users can update their like status for a post. (unlike)
+
+# BONUS Features:
+# 5. Following Users
+* Logged in users can choose to follow and unfollow any blog
+* Logged in users can view the posts from blogs they follow on their feed, as well as a list of what blogs they currently follow.
+
+# 6. Re-blog
+* Logged in users can add another users post to their own blogs. (with credit to the original poster)
+* Logged in users can view the posts they re-blogged on their own blog page.
+* Logged in users can remove a re-blogged post form their own blog.
+
+# Future Ideas:
+1. Tags
+2. Video posts
+3. Color themes (light/dark mode)
