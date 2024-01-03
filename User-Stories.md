@@ -34,7 +34,7 @@
       * So I can easily log out and keep my information secure.
 
 # 1. Blogs
-## Create Blogs
+## Creating Blogs
 * As a logged in user, I would like to have a clearly displayed button that will allow me to create a new blog.
   * When I'm logged in on any page of the site:
     * I can create a new blog with a title, profile picture and background image.
