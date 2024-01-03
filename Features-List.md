@@ -1,3 +1,4 @@
+# MVP's Feature List
 # 1. Blogs
 * Upon signing up for an account users will generate their first Blog. (primary blog)
 * Blogs can have public access or private access if the user wishes to control who is able to view their blog.
