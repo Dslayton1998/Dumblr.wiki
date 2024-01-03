@@ -17,6 +17,7 @@
     * I would like to be able to enter my email and password on a neatly presented form.
     * I would like the site to log me in upon successful completion of the log-in form.
       * So I can seamlessly access the functionality of the website.
+
   * When I enter invalid data on the log-in form:
     * I would like the site to inform me of the validations I have failed, and to repopulate the form with my valid entries (except my password).
       * So I can try again without needing to refill the form where my entries were valid.
