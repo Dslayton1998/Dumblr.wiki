@@ -24,7 +24,7 @@
 * Logged in users can update their like status for a post. (unlike)
 
 # BONUS Features:
-# 5. Following Users
+# 5. Following Blogs
 * Logged in users can choose to follow and unfollow any blog
 * Logged in users can view the posts from blogs they follow on their feed, as well as a list of what blogs they currently follow.
 
