@@ -7,7 +7,15 @@
 * Logged in users can view other users blogs, as well as their own blogs. (if blog is public)
 
 # 2. Posts
-* Unregistered users can view posts on any public blogs
+* Unregistered/unauthorized or logged in users can view posts on any public blogs
 * Logged in users can create new posts on any public blog.
 * Logged in users can update the contents of their post.
 * Logged in users can delete a post they created on any blog.
+
+# 3. Comments
+* Unregistered/unauthorized or logged in users can view comments left on posts in public blogs.
+* Logged in users can create a comment on any post they have access to.
+* Logged in users can update the content of any of their comments.
+* Logged in users can delete any comment they created.
+
+# 4. YTBD...
