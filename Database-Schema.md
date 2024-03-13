@@ -57,7 +57,7 @@
 |-------------	|-----------	|-----------------------	|
 | id          	| integer   	| not null, primary key 	|
 | comment       | string    	| not null              	|
-| user_id    	| integer   	| not null, foreign key         |
+| blog_id    	| integer   	| not null, foreign key         |
 | post_id   	| integer       | not null, foreign key         |
 
 * `user_id` references `Users` table
